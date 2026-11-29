@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beruniy FC - Epizodlar</title>
+<meta name="description" content="Beruniy FC: futbol haqida qisqa videolar. Har hafta yangi epizod.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --lime:#c8ff2e; --lime2:#8fd400; --card:rgba(16,44,26,.72);
+    --line:rgba(200,255,46,.18); --text:#eaf6e3; --muted:#a9c4a2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:"Barlow Condensed",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+    background:radial-gradient(120% 60% at 50% -10%, #123c22 0%, #082214 42%, #040d07 100%) fixed;
+    color:var(--text);min-height:100vh;padding:28px 18px 56px;display:flex;justify-content:center}
+  .wrap{width:100%;max-width:560px}
+  header{text-align:center;padding:12px 0 26px}
+  .crest{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;
+    background:radial-gradient(circle at 34% 28%, #e6ffa8, var(--lime) 46%, var(--lime2) 100%);
+    display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;
+    font-size:26px;color:#0a1a0c;box-shadow:0 14px 30px rgba(0,0,0,.55), inset 0 -6px 14px rgba(0,0,0,.25)}
+  h1{font-family:Anton,Impact,sans-serif;font-size:clamp(34px,9vw,46px);line-height:1;letter-spacing:.01em;text-transform:uppercase}
+  h1 span{color:var(--lime)}
+  .tag{margin-top:10px;font-size:19px;color:var(--muted);letter-spacing:.02em}
+  .count{display:inline-block;margin-top:16px;padding:7px 16px;border-radius:999px;font-weight:600;
+    font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);
+    border:1px solid var(--line);background:rgba(200,255,46,.06)}
+  ol{list-style:none;display:grid;gap:14px;margin-top:26px}
+  .ep{display:block;text-decoration:none;color:inherit;position:relative;padding:20px 20px 18px 74px;
+    border-radius:20px;background:linear-gradient(155deg, rgba(43,61,97,.30), var(--card));
+    border:1px solid rgba(255,255,255,.07);
+    box-shadow:0 18px 34px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.06);
+    transition:transform .16s ease, border-color .16s ease}
+  .ep:hover,.ep:focus-visible{transform:translateY(-2px);border-color:var(--line);outline:none}
+  .ep .num{position:absolute;left:18px;top:20px;width:42px;height:42px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;
+    font-size:20px;color:#0a1a0c;
+    background:radial-gradient(circle at 34% 28%, #e6ffa8, var(--lime) 50%, var(--lime2) 100%)}
+  .ep h2{font-family:Anton,Impact,sans-serif;font-size:24px;line-height:1.12;letter-spacing:.01em;
+    text-transform:uppercase;font-weight:400}
+  .ep p{margin-top:8px;font-size:17px;color:var(--muted);line-height:1.3}
+  .ep .meta{margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:15px;color:#8fae88}
+  .ep .meta b{color:var(--lime);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .ep .dot{width:4px;height:4px;border-radius:50%;background:#5a7355}
+  .soon{opacity:.72}
+  .soon:hover{transform:none;border-color:rgba(255,255,255,.07)}
+  .soon .num{background:rgba(255,255,255,.10);color:var(--text);box-shadow:none}
+  .cta{margin-top:26px;display:flex;flex-direction:column;gap:10px;align-items:center;padding:24px 20px;
+    border-radius:22px;text-align:center;background:linear-gradient(155deg, rgba(200,255,46,.10), rgba(16,44,26,.55));
+    border:1px solid var(--line)}
+  .cta p{font-size:19px;color:#d7ecd0}
+  .btn{display:inline-block;margin-top:4px;padding:15px 30px;border-radius:999px;font-family:Anton,Impact,sans-serif;
+    font-size:20px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;color:#0a1a0c;
+    background:linear-gradient(120deg,var(--lime),var(--lime2));box-shadow:0 18px 34px rgba(140,210,0,.28)}
+  footer{margin-top:32px;text-align:center;font-size:15px;color:#6d8a68;line-height:1.5}
+  footer a{color:#9dbf95}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="crest">FC</div>
+    <h1>Beruniy <span>FC</span></h1>
+    <p class="tag">Futbol haqida qisqa videolar. Har hafta yangi epizod.</p>
+    <div class="count">3 epizod</div>
+  </header>
+
+  <ol>
+    <li>
+      <a class="ep" href="https://www.instagram.com/reel/DgVzxwVsrrY/" target="_blank" rel="noopener">
+        <span class="num">1</span>
+        <h2>90-daqiqada gol: omad emas</h2>
+        <p>Nega oxirgi daqiqalarda gol ko'payadi. Uchta sabab.</p>
+        <div class="meta"><b>Ko'rish</b><span class="dot"></span>43 soniya</div>
+      </a>
+    </li>
+    <li>
+      <a class="ep" href="https://www.instagram.com/reel/DgV1M4AuAg_/" target="_blank" rel="noopener">
+        <span class="num">2</span>
+        <h2>Nega to'p oq-qora?</h2>
+        <p>1970, Telstar va qora-oq televizor. To'pning rangi tasodif emas.</p>
+        <div class="meta"><b>Ko'rish</b><span class="dot"></span>44 soniya</div>
+      </a>
+    </li>
+    <li>
+      <a class="ep" href="https://www.instagram.com/reel/DgV2-VQB47l/" target="_blank" rel="noopener">
+        <span class="num">3</span>
+        <h2>Haftalik taxmin: 1-hafta</h2>
+        <p>3 o'yin, 3 taxmin. Sen ham hisobingni yoz.</p>
+        <div class="meta"><b>Ko'rish</b><span class="dot"></span>39 soniya</div>
+      </a>
+    </li>
+    <li>
+      <div class="ep soon">
+        <span class="num">4</span>
+        <h2>Haftalik taxmin: natijalar</h2>
+        <p>Kim topdi, kim xato qildi. Keyingi hafta shu yerda.</p>
+        <div class="meta"><b>Tez orada</b><span class="dot"></span>7 dekabr</div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="cta">
+    <p>Yangi epizodlar Instagramda chiqadi.</p>
+    <a class="btn" href="https://www.instagram.com/beruniy.fcc/" target="_blank" rel="noopener">Obuna bo'lish</a>
+  </div>
+
+  <footer>
+    <p>Beruniy FC · 2026</p>
+    <p><a href="https://www.instagram.com/beruniy.fcc/" target="_blank" rel="noopener">@beruniy.fcc</a></p>
+  </footer>
+</div>
+</body>
+</html>
